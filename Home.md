@@ -1,3 +1,4 @@
 Welcome to the ModManager wiki!
 
-Currently is there not much to document
+### FAQ
+The FAQ can be found [here](https://github.com/DeathsGun/ModManager/wiki/FAQ)
