@@ -41,5 +41,6 @@ As a developer you can do several things:
 2. Use the same version in the `fabric.mod.json` and the `versionNumber` field of Modrinth
 
 Extras:
-For better compatibility with ModManager I suggest setting the project id via `fabric.mod.json` the documentation for that can be found [here](https://github.com/DeathsGun/ModManager/wiki/Options-in-the-fabric.mod.json#setting-the-modrinth-id)
+For better compatibility with ModManager I suggest setting the project id via `fabric.mod.json`<br>
+the documentation for that can be found [here](https://github.com/DeathsGun/ModManager/wiki/Options-in-the-fabric.mod.json#setting-the-modrinth-id)
 
