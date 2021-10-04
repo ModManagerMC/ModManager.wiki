@@ -1,4 +1,4 @@
-When writing ModManager I stumbled across inconsistencies ways to define versions in the minecraft community.<br>
+When writing ModManager I stumbled across inconsistencies in the ways to define versions in the minecraft community.<br>
 Which provides challenges as version should be in the best case comparable.
 
 ## Whats the deal about versioning?
